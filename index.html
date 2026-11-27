@@ -30,6 +30,7 @@
 
   Paramètres d'URL :
     ?ecran=<nom>     nom de l'écran (obligatoire)
+    ?cinema=<nom>    vitrine : sous-dossier du cinéma dans le dépôt (palace, cosmo) et logo affiché
     &demo=1          playlist de démonstration
     &cinema=cosmo    charte Cosmo (sinon le champ « cinema » du fichier, sinon Palace)
     &orientation=portrait|paysage  (sinon déduite de l'écran : plus haut que large = portrait, scène 1080x1920)
@@ -102,15 +103,16 @@
   .ligne .v i { display: inline-block; width: 60px; height: 60px; border-radius: 50%; vertical-align: middle; margin: 0 32px 0 13px; }
   .ligne .v span { display: inline-block; vertical-align: middle; line-height: 1; font-size: 44px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
   .ligne .v small { display: block; margin-top: 13px; font-size: 28px; font-weight: 600; letter-spacing: .03em; text-transform: none; color: #B8B6AE; }
-  .ligne.acces-ouvert .v i { background: #3FD07F; -webkit-box-shadow: 0 0 37px rgba(63,208,127,.7); box-shadow: 0 0 37px rgba(63,208,127,.7); }
-  .ligne.acces-ouvert .v span { color: #3FD07F; }
-  .ligne.acces-ferme .v i { background: #E5484D; -webkit-box-shadow: 0 0 32px rgba(229,72,77,.55); box-shadow: 0 0 32px rgba(229,72,77,.55); }
-  .ligne.acces-ferme .v span { color: #FF6B70; }
-  .ligne.acces-ouvert { background: rgba(63,208,127,.10); }
+  .ligne.acces-ouvert .v i { background: #4FB37E; -webkit-box-shadow: 0 0 36px rgba(79,179,126,.55); box-shadow: 0 0 36px rgba(79,179,126,.55); }
+  .ligne.acces-ouvert .v span { color: #6FD39C; }
+  .ligne.acces-ferme .v i { background: #B8473F; }
+  .ligne.acces-ferme .v span { color: #F4F2EC; }
+  .ligne.acces-ouvert { background: #15291F; }
   .ligne .h, .entetes .h { width: 280px; }
   .ligne .h { font-size: 117px; letter-spacing: .02em; }
   .ligne .s, .entetes .s { width: 173px; }
   .ligne .s b { display: inline-block; width: 97px; height: 97px; line-height: 101px; text-align: center; border-radius: 8px; background: #C12C57; color: #FFF; font-size: 72px; font-weight: 400; vertical-align: middle; }
+  .sans-acces .ligne .t { max-width: 1253px; }
   .ligne .t { max-width: 800px; overflow: hidden; text-overflow: ellipsis; font-size: 72px; text-transform: uppercase; letter-spacing: .05em; }
   .ligne em { display: inline-block; vertical-align: top; margin-top: 44px; }
 
@@ -176,19 +178,22 @@
   .portrait .infos { top: 1187px; left: 0; width: 1080px; height: 733px; }
   .portrait .infos .centre { vertical-align: top; padding: 37px 60px 66px; }
   .portrait .jours { margin-top: 32px; }
-  /* Prochaines séances : 5 lignes de H/φ⁴ ; voyant en haut de ligne, heure + salle + film dessous */
+  /* Prochaines séances en portrait : 5 lignes de 320 px */
   .portrait .tableau { width: 1080px; height: 1920px; padding: 66px 60px 0; }
   .portrait .entetes { display: none; }
-  .portrait .lignes { top: 453px; left: 60px; width: 960px; }
-  .portrait .ligne { height: 280px; }
+  .portrait .lignes { top: 290px; left: 60px; width: 960px; }
+  .portrait .ligne { height: 320px; }
+  /* 15/11 soir : titre sur toute la largeur (jamais tronqué) ; heure, salle et voyant sur la ligne du dessus */
   .portrait .ligne > span { position: absolute; height: auto; line-height: 1; }
-  .portrait .ligne .v { top: 32px; left: 0; width: 960px; }
-  .portrait .ligne .v i { margin: 0 32px 0 0; }
-  .portrait .ligne .v small { display: inline; margin: 0 0 0 20px; }
-  .portrait .ligne .h { top: 130px; left: 0; width: 280px; }
-  .portrait .ligne .s { top: 140px; left: 280px; width: 130px; }
-  .portrait .ligne .t { top: 152px; left: 413px; width: 547px; max-width: 547px; }
-  .portrait .ligne em { position: absolute; top: 236px; left: 413px; margin: 0; vertical-align: baseline; }
+  .portrait .ligne .h { top: 26px; left: 0; width: 300px; font-size: 150px; }
+  .portrait .ligne .s { top: 42px; left: 322px; width: 140px; }
+  .portrait .ligne .s b { width: 118px; height: 118px; line-height: 124px; font-size: 90px; }
+  .portrait .ligne em { position: absolute; top: 168px; left: 322px; margin: 0; vertical-align: baseline; }
+  .portrait .ligne .v { top: 56px; left: 492px; width: 468px; }
+  .portrait .ligne .v i { margin: 0 20px 0 0; }
+  .portrait .ligne .v span { font-size: 40px; }
+  .portrait .ligne .v small { display: block; margin: 10px 0 0; font-size: 34px; }
+  .portrait .ligne .t { top: 208px; left: 0; width: 960px; max-width: 960px; font-size: 92px; }
   /* Programme de la semaine : une page par jour, 8 films au plus par page */
   .semp { position: absolute; top: 0; left: 0; width: 1080px; height: 1920px; padding: 66px 60px 0; }
   .semp .filet { margin: 20px 0 32px; }
@@ -258,7 +263,7 @@
   if (params.maintenant) { var lu = lire(params.maintenant); if (lu) DECALAGE = lu.t - Date.now(); }
   function maint() { return Date.now() + DECALAGE; }
   var config = {
-    source: MODE === 'vitrine' ? 'ecrans/' + nom + '.json' : '/api/playlist/' + nom,
+    source: MODE === 'vitrine' ? (/^[\w-]+$/.test(params.cinema || '') ? params.cinema + '/' : '') + 'ecrans/' + nom + '.json' : '/api/playlist/' + nom,
     relecture: MODE === 'vitrine' ? 15 * 60 * 1000 : 60 * 1000,
     joursMax: 3,
     lignesMax: 7,
@@ -459,26 +464,28 @@
   // Voyant d'accès : vert « Salle ouverte » dès el.acces minutes avant la séance (10 par défaut),
   // rouge « Patientez » avant, avec l'heure d'ouverture. Un tableau sans salles garde les 5 prochaines séances.
   function tableau(el) {
-    var acces = el.acces != null && el.acces !== '' && !isNaN(el.acces) ? Number(el.acces) : 10, now = maint(), vues = {}, s = [];
+    // acces : minutes d'ouverture avant la séance (10 par défaut) ; false, "non" ou négatif = pas de voyant (Palace : annonce orale)
+    var sansAcces = el.acces === false || el.acces === 'non' || el.acces === 'desactive' || (el.acces !== '' && el.acces != null && !isNaN(el.acces) && Number(el.acces) < 0);
+    var acces = !sansAcces && el.acces != null && el.acces !== '' && !isNaN(el.acces) ? Number(el.acces) : 10, now = maint(), vues = {}, s = [];
     aVenir(el.seances).forEach(function (x) {
       var cle = x.salle != null && x.salle !== '' ? 'salle' + x.salle : 'seance' + s.length;
       if (vues[cle] || s.length >= 5) return;
       vues[cle] = true; s.push(x);
     });
     var salles = s.some(function (x) { return x.salle != null && x.salle !== ''; });
-    var c = couche('<div class="tableau"><div class="rubrique">Prochaines séances</div><div class="filet"></div>' +
-      '<div class="entetes"><span class="v">Accès</span><span class="h">Heure</span>' + (salles ? '<span class="s">Salle</span>' : '') + '<span>Film</span></div><div class="lignes">' +
+    var c = couche('<div class="tableau' + (sansAcces ? ' sans-acces' : '') + '"><div class="rubrique">Prochaines séances</div><div class="filet"></div>' +
+      '<div class="entetes">' + (sansAcces ? '' : '<span class="v">Accès</span>') + '<span class="h">Heure</span>' + (salles ? '<span class="s">Salle</span>' : '') + '<span>Film</span></div><div class="lignes">' +
       s.map(function (x) {
         var ouvert = now >= x.t - acces * 60000;
         var hm = /(\d\d)h(\d\d)/.exec(x.heure), m = hm ? ((+hm[1] * 60 + +hm[2] - acces) % 1440 + 1440) % 1440 : 0;
-        return '<div class="ligne ' + (ouvert ? 'acces-ouvert' : 'acces-ferme') + '">' +
-          '<span class="v"><i></i><span>' + (ouvert ? 'Salle ouverte' : 'Patientez') + '<small>' + (ouvert ? 'Vous pouvez entrer' : 'Ouverture à ' + pad(Math.floor(m / 60)) + 'h' + pad(m % 60)) + '</small></span></span>' +
+        return '<div class="ligne' + (sansAcces ? '' : ouvert ? ' acces-ouvert' : ' acces-ferme') + '">' + (sansAcces ? '' :
+          '<span class="v"><i></i><span>' + (ouvert ? 'Salle ouverte' : 'Patientez') + '<small>' + (ouvert ? 'Vous pouvez entrer' : 'Ouverture à ' + pad(Math.floor(m / 60)) + 'h' + pad(m % 60)) + '</small></span></span>') +
           '<span class="h">' + x.heure + '</span>' +
           (salles ? '<span class="s">' + (x.salle != null && x.salle !== '' ? '<b>' + esc(x.salle) + '</b>' : '') + '</span>' : '') +
           '<span class="t">' + esc(x.titre) + '</span>' + (x.version ? '<em>' + esc(x.version) + '</em>' : '') + '</div>';
       }).join('') + '</div></div>' + bandeau());
     // titre trop long : la police se réduit (jusqu'à 60 px) avant de tronquer
-    reduire(c.getElementsByClassName('t'), 72, PORTRAIT ? 44 : 52);
+    reduire(c.getElementsByClassName('t'), PORTRAIT ? 92 : 72, 52);
   }
 
   // Programme de la semaine. Jours comptés à l'heure du cinéma (décalage des séances), pas du fuseau de l'écran.
