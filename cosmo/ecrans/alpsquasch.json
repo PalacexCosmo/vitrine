@@ -2,6 +2,591 @@
  "ecran": "alpsquasch",
  "libelle": "alpsquasch",
  "cinema": "cosmo",
- "elements": [],
- "genereLe": "2026-11-27T20:47:16.327Z"
+ "elements": [
+  {
+   "type": "semaine",
+   "duree": 35,
+   "films": [
+    {
+     "titre": "Jupiter",
+     "affiche": "https://image.tmdb.org/t/p/w780/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-27T13:25:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-27T18:45:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-27T21:05:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-28T13:40:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-28T20:45:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-29T13:40:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-29T20:45:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-30T13:25:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-30T18:45:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-30T20:45:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-01T13:25:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-01T18:45:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-01T20:45:00+01:00",
+       "version": null,
+       "salle": 2
+      }
+     ]
+    },
+    {
+     "titre": "Hunger Games : Lever de soleil sur la moisson",
+     "affiche": "https://image.tmdb.org/t/p/w780/2crlvf4VsSQORysk1A8o2jBUduI.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-27T13:30:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-27T16:45:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-27T20:00:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-28T13:30:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-28T16:45:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-28T20:00:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-29T13:30:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-29T16:45:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-29T20:00:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-30T13:30:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-30T16:45:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-11-30T20:00:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-01T13:30:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-01T16:45:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-01T20:00:00+01:00",
+       "version": null,
+       "salle": 5
+      }
+     ]
+    },
+    {
+     "titre": "L’Affaire Marie-Claire",
+     "affiche": "https://image.tmdb.org/t/p/w780/eJyYB3D5YeJp20r3yZFwQW23Rp3.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-27T13:30:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-30T13:30:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-01T13:30:00+01:00",
+       "version": null,
+       "salle": 2
+      }
+     ]
+    },
+    {
+     "titre": "Billie, à la croisée des mondes",
+     "affiche": "https://image.tmdb.org/t/p/w780/oifSgkd0jb7ycHUld3IKRVCvmyZ.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-27T13:45:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-27T16:05:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-27T18:25:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-28T13:45:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-28T16:05:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-28T18:25:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-29T13:45:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-29T16:05:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-29T18:25:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-30T13:45:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-30T16:05:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-30T18:25:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-30T20:45:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-12-01T13:45:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-12-01T16:05:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-12-01T18:25:00+01:00",
+       "version": null,
+       "salle": 1
+      }
+     ]
+    },
+    {
+     "titre": "Mon beau-père, ma belle-fille et moi",
+     "affiche": "https://image.tmdb.org/t/p/w780/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-27T13:55:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-27T21:00:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-28T14:05:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-28T18:45:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-28T21:05:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-29T14:05:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-29T21:05:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-30T13:55:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-30T21:00:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-01T13:55:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-01T15:45:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-01T21:00:00+01:00",
+       "version": null,
+       "salle": 4
+      }
+     ]
+    },
+    {
+     "titre": "Camembert",
+     "affiche": "https://image.tmdb.org/t/p/w780/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-27T15:20:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-27T19:05:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-27T21:05:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-28T15:20:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-28T19:05:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-29T15:20:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-29T19:05:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-30T15:20:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-30T19:05:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-30T21:05:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-01T15:20:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-01T19:05:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-01T21:05:00+01:00",
+       "version": null,
+       "salle": 3
+      }
+     ]
+    },
+    {
+     "titre": "Paper Tiger",
+     "affiche": "https://image.tmdb.org/t/p/w780/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-27T15:40:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-27T20:45:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-28T15:40:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-28T20:45:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-29T15:40:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-29T20:45:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-11-30T15:40:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-30T18:10:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-01T18:10:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-01T20:45:00+01:00",
+       "version": null,
+       "salle": 1
+      }
+     ]
+    },
+    {
+     "titre": "Scrooge",
+     "affiche": "https://image.tmdb.org/t/p/w780/uxYPnpkSmG1iluoSB0fOtYK7BfM.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-27T16:15:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-28T16:15:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-29T16:15:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-11-30T16:15:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-01T16:15:00+01:00",
+       "version": null,
+       "salle": 3
+      }
+     ]
+    },
+    {
+     "titre": "Il faut brûler maman",
+     "affiche": "https://image.tmdb.org/t/p/w780/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-27T17:15:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-28T17:15:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-28T21:05:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-29T17:15:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-29T21:05:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-30T17:15:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-01T17:15:00+01:00",
+       "version": null,
+       "salle": 4
+      }
+     ]
+    },
+    {
+     "titre": "LES SECRETS DES ESCARTONS LA CHARTE DES LIBERTES BRIANCONNAISES",
+     "affiche": null,
+     "seances": [
+      {
+       "debut": "2026-11-27T18:45:00+01:00",
+       "version": null,
+       "salle": 2
+      }
+     ]
+    },
+    {
+     "titre": "Le Noël d'Ernest et Célestine",
+     "affiche": "https://image.tmdb.org/t/p/w780/7MkyPjYtscKP5oxPVZT6XjZJU99.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-28T13:35:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-11-29T13:35:00+01:00",
+       "version": null,
+       "salle": 4
+      }
+     ]
+    },
+    {
+     "titre": "Moulin",
+     "affiche": "https://image.tmdb.org/t/p/w780/niEnEAPjqc2Mey6IiVPtBun45ZV.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-28T18:05:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-11-29T18:05:00+01:00",
+       "version": null,
+       "salle": 2
+      }
+     ]
+    },
+    {
+     "titre": "Au fil de l’eau, de l’insouciance à la désobéissance",
+     "affiche": "https://image.tmdb.org/t/p/w780/m2naaOQPeVfUS8cvY3v7lRJR8NB.jpg",
+     "seances": [
+      {
+       "debut": "2026-11-29T18:40:00+01:00",
+       "version": null,
+       "salle": 3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "genereLe": "2026-11-27T20:50:04.777Z"
 }
