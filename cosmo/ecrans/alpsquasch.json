@@ -5,18 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd568aeddcdcea85dd3c3d3f758053b.mp4",
-   "duree": 0,
-   "titre": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON"
-  },
-  {
-   "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd656aedde7c3a7678bdecfd06e053b.mp4",
-   "duree": 0,
-   "titre": "LE NOEL D'ERNEST ET CELESTINE"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd664aedde9c3a57adcf2c7bf66053b.mp4",
    "duree": 0,
    "titre": "JUPITER"
@@ -50,6 +38,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdba76aaedd9eddf147cac9babf54053b.mp4",
    "duree": 0,
    "titre": "SCROOGE"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd568aeddcdcea85dd3c3d3f758053b.mp4",
+   "duree": 0,
+   "titre": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON"
   },
   {
    "type": "video",
@@ -448,5 +442,5 @@
    ]
   }
  ],
- "genereLe": "2026-11-28T23:08:54.523Z"
+ "genereLe": "2026-11-29T15:38:59.713Z"
 }
