@@ -5,12 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
-   "duree": 0,
-   "titre": "BILLIE, A LA CROISEE DES MONDES"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdba76aaedd9eddf147cac9babf54053b.mp4",
    "duree": 0,
    "titre": "SCROOGE"
@@ -32,6 +26,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbad40aedd9de9bd6af8d0d3f566053b.mp4",
    "duree": 0,
    "titre": "MOULIN"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
+   "duree": 0,
+   "titre": "BILLIE, A LA CROISEE DES MONDES"
   },
   {
    "type": "video",
@@ -442,5 +442,5 @@
    ]
   }
  ],
- "genereLe": "2026-11-29T17:54:00.430Z"
+ "genereLe": "2026-11-29T18:09:00.507Z"
 }
