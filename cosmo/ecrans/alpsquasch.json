@@ -5,12 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe612aeddf0d6f646ff8eedf56a053b.mp4",
-   "duree": 0,
-   "titre": "PAPER TIGER"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
    "duree": 0,
    "titre": "BILLIE, A LA CROISEE DES MONDES"
@@ -56,6 +50,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdba746aedde8e2a70289ecb8db50053b.mp4",
    "duree": 0,
    "titre": "IL FAUT BRULER MAMAN"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe612aeddf0d6f646ff8eedf56a053b.mp4",
+   "duree": 0,
+   "titre": "PAPER TIGER"
   },
   {
    "type": "semaine",
@@ -318,5 +318,5 @@
    ]
   }
  ],
- "genereLe": "2026-11-30T19:24:08.730Z"
+ "genereLe": "2026-11-30T20:24:09.053Z"
 }
