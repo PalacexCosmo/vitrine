@@ -5,12 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd14caedde0e6bd7cd789f8e948053b.mp4",
-   "duree": 0,
-   "titre": "ASTERIX : LE ROYAUME DE NUBIE"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
    "duree": 0,
    "titre": "BILLIE, A LA CROISEE DES MONDES"
@@ -50,6 +44,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbff75aeddfdf38b47fe8dc0e731053b.mp4",
    "duree": 0,
    "titre": "MON BEAU-PERE, MA BELLE-FILLE ET MOI"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd14caedde0e6bd7cd789f8e948053b.mp4",
+   "duree": 0,
+   "titre": "ASTERIX : LE ROYAUME DE NUBIE"
   },
   {
    "type": "video",
@@ -784,5 +784,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-02T18:54:24.285Z"
+ "genereLe": "2026-12-02T20:09:24.682Z"
 }
