@@ -5,12 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd568aeddcdcea85dd3c3d3f758053b.mp4",
-   "duree": 0,
-   "titre": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd664aedde9c3a57adcf2c7bf66053b.mp4",
    "duree": 0,
    "titre": "JUPITER"
@@ -32,6 +26,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbff79aeddffe8b36cc3ccc0ea62053b.mp4",
    "duree": 0,
    "titre": "CLAUDE"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd568aeddcdcea85dd3c3d3f758053b.mp4",
+   "duree": 0,
+   "titre": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON"
   },
   {
    "type": "video",
@@ -541,5 +541,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-05T21:10:18.909Z"
+ "genereLe": "2026-12-05T22:10:19.247Z"
 }
