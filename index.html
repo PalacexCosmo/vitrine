@@ -222,13 +222,15 @@
   /* Vidéo : hors de la scène, plein écran */
   #video-zone { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: #000; display: none; z-index: 10; }
   #video-zone video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: #000; }
-  #video-zone .legende { position: absolute; left: 0; bottom: 0; width: 100%; padding: 0 3% 2.5%; color: #FFF; font-family: 'Pathway Gothic One', Arial, sans-serif; text-transform: uppercase; letter-spacing: .06em; text-shadow: 0 2px 12px rgba(0,0,0,.9); }
+  /* Dernière image de la vidéo précédente, gardée à l'écran pendant le chargement de la suivante (au lieu d'un noir) */
+  #video-zone canvas { position: absolute; display: none; z-index: 1; }
+  #video-zone .legende { position: absolute; z-index: 2; left: 0; bottom: 0; width: 100%; padding: 0 3% 2.5%; color: #FFF; font-family: 'Pathway Gothic One', Arial, sans-serif; text-transform: uppercase; letter-spacing: .06em; text-shadow: 0 2px 12px rgba(0,0,0,.9); }
   #video-zone .legende b { font-weight: 400; color: #FF8FB0; }
 </style>
 </head>
 <body>
 <div class="scene" id="scene"></div>
-<div id="video-zone"><video id="video" muted playsinline preload="auto"></video><div class="legende" id="legende"></div></div>
+<div id="video-zone"><video id="video" muted playsinline preload="auto"></video><canvas id="fige"></canvas><div class="legende" id="legende"></div></div>
 
 <script>
 (function () {
@@ -386,7 +388,8 @@
     c.className = 'couche' + (noir ? ' noir' : '');
     c.innerHTML = html || '';
     $('scene').appendChild(c);
-    setTimeout(function () { c.className += ' visible'; }, 30);
+    if (videoVisible) { c.style.webkitTransition = c.style.transition = 'none'; c.className += ' visible'; setTimeout(function () { c.style.webkitTransition = c.style.transition = ''; }, 50); }
+    else setTimeout(function () { c.className += ' visible'; }, 30);
     var ancienne = active; active = c;
     if (ancienne) setTimeout(function () { if (ancienne.parentNode) ancienne.parentNode.removeChild(ancienne); }, 900);
     return c;
@@ -399,21 +402,23 @@
     if (enAttente) return;
     enAttente = true;
     couche('<div class="attente"><div><img src="' + LOGO + '" alt=""></div></div>', true);
+    cacherVideo();
   }
 
   function montrer(el) {
     var ms = Math.max(2, Number(el.duree) || 10) * 1000;
     if (el.type === 'video') return jouerVideo(el);
-    if (el.type === 'semaine') return semaine(el, ms);
+    if (el.type === 'semaine') { setTimeout(cacherVideo, 60); return semaine(el, ms); }
     if (el.type === 'image') {
       var c = couche('', true), img = new Image();
       img.className = 'media';
-      img.onload = function () { placer(img, 0, 0, SW, SH, false); c.appendChild(img); };
+      img.onload = function () { placer(img, 0, 0, SW, SH, false); c.appendChild(img); cacherVideo(); };
       img.onerror = function () { clearTimeout(minuteur); minuteur = setTimeout(suivant, 500); };
       img.src = el.media;
     } else if (el.type === 'film') ficheFilm(el);
     else if (el.type === 'seances') tableau(el);
     else if (el.type === 'demo') couche('<div class="demo-visuel" style="background:' + esc(el.fond) + ';color:' + esc(el.encre) + '"><div><b>' + esc(el.titre) + '</b><span>' + esc(el.texte) + '</span></div></div>');
+    if (el.type !== 'image') setTimeout(cacherVideo, 60);
     minuteur = setTimeout(suivant, ms);
   }
 
@@ -601,8 +606,32 @@
   }
 
   // ---------- Vidéo sans le son ; duree 0 = en entier, sinon coupée à duree ; sautée si erreur ou démarrage bloqué
-  var video = $('video'), minVideo = [];
+  // Pas d'écran noir entre deux vidéos (Vincent, 05/12) :
+  //  - même vidéo à la suite (ou playlist d'une seule vidéo) : jamais rechargée, on revient au début (boucle native si seule) ;
+  //  - autre vidéo : la dernière image reste affichée (copie sur un canevas) jusqu'à ce que la suivante joue ;
+  //  - vers une image, une fiche, un tableau : la vidéo reste à l'écran jusqu'à ce que la nouvelle couche soit prête.
+  var video = $('video'), fige = $('fige'), minVideo = [], videoMedia = null, videoVisible = false;
   video.muted = true;
+  function figer() {
+    try {
+      var vw = video.videoWidth, vh = video.videoHeight;
+      if (!vw || !vh) return;
+      fige.width = vw; fige.height = vh;
+      fige.getContext('2d').drawImage(video, 0, 0, vw, vh);
+      var L = window.innerWidth, H = window.innerHeight, r = vw / vh, w, h;
+      if (r > L / H) { w = L; h = Math.round(L / r); } else { h = H; w = Math.round(H * r); }
+      var st = fige.style;
+      st.width = w + 'px'; st.height = h + 'px'; st.left = Math.round((L - w) / 2) + 'px'; st.top = Math.round((H - h) / 2) + 'px';
+      st.display = 'block';
+    } catch (x) {}
+  }
+  function cacherVideo() {
+    if (!videoVisible) return;
+    videoVisible = false; videoMedia = null;
+    $('video-zone').style.display = 'none'; fige.style.display = 'none';
+    video.loop = false; video.ontimeupdate = null;
+    try { video.pause(); video.removeAttribute('src'); video.load(); } catch (x) {}
+  }
   function jouerVideo(el) {
     // Aperçu de l'admin (?apercu=1) : aucune vidéo chargée, un simple carton de 4 s à la place
     if (params.apercu === '1') {
@@ -611,30 +640,63 @@
       minuteur = setTimeout(suivant, 4000);
       return;
     }
-    var fini = false, demarre = false;
+    var fini = false, demarre = false, coupe = Number(el.duree) > 0;
+    // Seule vidéo jouable de la playlist, jouée en entier : boucle native, sans aucune coupure
+    var jouables = 0;
+    for (var i = 0; i < liste.length; i++) if (jouable(liste[i])) jouables++;
+    var seule = jouables === 1 && !coupe;
+    function garde() {
+      while (minVideo.length) clearTimeout(minVideo.pop());
+      minVideo.push(setTimeout(fin, coupe ? Number(el.duree) * 1000 + config.videoDemarrageMax : config.videoDureeMax));
+    }
     function fin() {
       if (fini) return; fini = true;
       while (minVideo.length) clearTimeout(minVideo.pop());
-      video.onended = video.onerror = video.onplaying = null;
-      try { video.pause(); video.removeAttribute('src'); video.load(); } catch (x) {}
-      $('video-zone').style.display = 'none';
+      video.onended = video.onerror = video.onplaying = video.ontimeupdate = null;
+      video.loop = false;
+      try { video.pause(); } catch (x) {}
+      figer();   // la dernière image reste à l'écran, la vidéo n'est retirée qu'une fois l'élément suivant prêt
       suivant();
     }
+    function echec() {   // vidéo illisible : on la retire tout de suite pour ne pas la reprendre au début
+      videoMedia = null;
+      fin();
+    }
     $('legende').innerHTML = el.titre ? (el.bientot ? '<b>Bientôt</b> · ' : '') + esc(el.titre) : '';
-    $('video-zone').style.display = 'block';
-    video.onended = fin; video.onerror = fin;
+    $('video-zone').style.display = 'block'; videoVisible = true;
+    video.onended = fin; video.onerror = echec;
     video.onplaying = function () {
+      fige.style.display = 'none';
       if (demarre) return; demarre = true;
-      if (Number(el.duree) > 0) minVideo.push(setTimeout(fin, Number(el.duree) * 1000));   // coupée à la durée choisie
+      if (coupe) minVideo.push(setTimeout(fin, Number(el.duree) * 1000));   // coupée à la durée choisie
     };
-    minVideo.push(setTimeout(function () { if (!demarre) fin(); }, config.videoDemarrageMax));
-    minVideo.push(setTimeout(fin, Number(el.duree) > 0 ? Number(el.duree) * 1000 + config.videoDemarrageMax : config.videoDureeMax));
+    // Boucle native : à chaque retour au début, on vérifie que la playlist n'a pas changé et que la vidéo est toujours programmée
+    var dernier = 0;
+    video.ontimeupdate = seule ? function () {
+      var t = video.currentTime;
+      if (t + 0.5 < dernier) {
+        garde();
+        if ((prochaine && JSON.stringify(prochaine) !== JSON.stringify(liste)) || !jouable(el)) { dernier = t; return fin(); }
+      }
+      dernier = t;
+    } : null;
+    minVideo.push(setTimeout(function () { if (!demarre) echec(); }, config.videoDemarrageMax));
+    garde();
     try {
       video.muted = true; video.volume = 0;
-      video.src = el.media; video.load();
-      var p = video.play();
-      if (p && p['catch']) p['catch'](function () { fin(); });
-    } catch (x) { fin(); }
+      video.loop = seule;
+      var p;
+      if (videoMedia === el.media) {
+        // même fichier qu'à l'instant : retour au début, sans rechargement
+        try { video.currentTime = 0; } catch (x) {}
+        p = video.play();
+      } else {
+        videoMedia = el.media;
+        video.src = el.media; video.load();
+        p = video.play();
+      }
+      if (p && p['catch']) p['catch'](function () { echec(); });
+    } catch (x) { echec(); }
   }
 
   charger();
