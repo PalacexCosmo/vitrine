@@ -5,12 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbff79aeddffe8b36cc3ccc0ea62053b.mp4",
-   "duree": 0,
-   "titre": "CLAUDE"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd568aeddcdcea85dd3c3d3f758053b.mp4",
    "duree": 0,
    "titre": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON"
@@ -20,6 +14,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe612aeddf0d6f646ff8eedf56a053b.mp4",
    "duree": 0,
    "titre": "PAPER TIGER"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbff79aeddffe8b36cc3ccc0ea62053b.mp4",
+   "duree": 0,
+   "titre": "CLAUDE"
   },
   {
    "type": "video",
@@ -319,5 +319,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-06T23:10:27.524Z"
+ "genereLe": "2026-12-06T23:25:27.610Z"
 }
