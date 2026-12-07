@@ -5,12 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdba746aedde8e2a70289ecb8db50053b.mp4",
-   "duree": 0,
-   "titre": "IL FAUT BRULER MAMAN"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd664aedde9c3a57adcf2c7bf66053b.mp4",
    "duree": 0,
    "titre": "JUPITER"
@@ -56,6 +50,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbda7aaeddf5b6af5bdcecc0d948053b.mp4",
    "duree": 0,
    "titre": "CAMEMBERT"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdba746aedde8e2a70289ecb8db50053b.mp4",
+   "duree": 0,
+   "titre": "IL FAUT BRULER MAMAN"
   },
   {
    "type": "semaine",
@@ -319,5 +319,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-07T20:25:34.523Z"
+ "genereLe": "2026-12-07T20:55:34.694Z"
 }
