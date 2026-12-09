@@ -5,21 +5,15 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd664aedde9c3a57adcf2c7bf66053b.mp4",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf26baeddddf69656ffd8dece4c053b.mp4",
    "duree": 0,
-   "titre": "JUPITER"
+   "titre": "CHANGER L'EAU DES FLEURS"
   },
   {
    "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd14caedde0e6bd7cd789f8e948053b.mp4",
    "duree": 0,
    "titre": "ASTERIX : LE ROYAUME DE NUBIE"
-  },
-  {
-   "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf26baeddddf69656ffd8dece4c053b.mp4",
-   "duree": 0,
-   "titre": "CHANGER L'EAU DES FLEURS"
   },
   {
    "type": "video",
@@ -32,6 +26,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbff79aeddffe8b36cc3ccc0ea62053b.mp4",
    "duree": 0,
    "titre": "CLAUDE"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd664aedde9c3a57adcf2c7bf66053b.mp4",
+   "duree": 0,
+   "titre": "JUPITER"
   },
   {
    "type": "video",
@@ -80,56 +80,233 @@
    "duree": 35,
    "films": [
     {
-     "titre": "Le Chat Chapeauté",
-     "affiche": "https://image.tmdb.org/t/p/w780/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
+     "titre": "Changer l'Eau des Fleurs",
+     "affiche": "https://image.tmdb.org/t/p/w780/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
      "seances": [
       {
-       "debut": "2026-12-09T13:30:00+01:00",
+       "debut": "2026-12-10T13:25:00+01:00",
        "version": null,
        "salle": 3
       },
       {
-       "debut": "2026-12-09T18:00:00+01:00",
+       "debut": "2026-12-10T15:40:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-10T20:45:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-11T13:25:00+01:00",
        "version": null,
        "salle": 3
       },
       {
-       "debut": "2026-12-10T18:10:00+01:00",
+       "debut": "2026-12-11T15:40:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-11T20:45:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-12T15:40:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-12T20:45:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-13T15:40:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-13T20:45:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-14T13:25:00+01:00",
        "version": null,
        "salle": 3
       },
       {
-       "debut": "2026-12-11T18:10:00+01:00",
+       "debut": "2026-12-14T15:40:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-14T20:45:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-15T13:25:00+01:00",
        "version": null,
        "salle": 3
       },
       {
-       "debut": "2026-12-12T13:30:00+01:00",
+       "debut": "2026-12-15T15:40:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-15T20:45:00+01:00",
+       "version": null,
+       "salle": 4
+      }
+     ]
+    },
+    {
+     "titre": "Astérix : Le Royaume de Nubie",
+     "affiche": "https://image.tmdb.org/t/p/w780/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
+     "seances": [
+      {
+       "debut": "2026-12-10T13:30:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-10T16:15:00+01:00",
        "version": null,
        "salle": 3
       },
       {
-       "debut": "2026-12-12T18:00:00+01:00",
+       "debut": "2026-12-10T21:15:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-11T16:15:00+01:00",
        "version": null,
        "salle": 3
       },
       {
-       "debut": "2026-12-13T13:30:00+01:00",
+       "debut": "2026-12-11T21:15:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-12T13:40:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-12T16:00:00+01:00",
        "version": null,
        "salle": 3
       },
       {
-       "debut": "2026-12-13T18:00:00+01:00",
+       "debut": "2026-12-12T21:05:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-13T13:40:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-13T16:00:00+01:00",
        "version": null,
        "salle": 3
       },
       {
-       "debut": "2026-12-14T18:10:00+01:00",
+       "debut": "2026-12-13T21:05:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-14T16:15:00+01:00",
        "version": null,
        "salle": 3
       },
       {
-       "debut": "2026-12-15T18:10:00+01:00",
+       "debut": "2026-12-14T21:15:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-15T16:15:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-15T21:15:00+01:00",
+       "version": null,
+       "salle": 2
+      }
+     ]
+    },
+    {
+     "titre": "Hunger Games : Lever de soleil sur la moisson",
+     "affiche": "https://image.tmdb.org/t/p/w780/2crlvf4VsSQORysk1A8o2jBUduI.jpg",
+     "seances": [
+      {
+       "debut": "2026-12-10T13:30:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-10T20:35:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-11T13:30:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-11T20:35:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-12T15:40:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-12T20:25:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-13T15:40:00+01:00",
+       "version": null,
+       "salle": 2
+      },
+      {
+       "debut": "2026-12-13T20:25:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-14T13:30:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-14T20:35:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-15T13:30:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-15T20:35:00+01:00",
        "version": null,
        "salle": 3
       }
@@ -139,16 +316,6 @@
      "titre": "Claude",
      "affiche": "https://image.tmdb.org/t/p/w780/AvZYPtg0PRXKVPVdMhvWIdTiX7a.jpg",
      "seances": [
-      {
-       "debut": "2026-12-09T13:35:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-09T19:00:00+01:00",
-       "version": null,
-       "salle": 2
-      },
       {
        "debut": "2026-12-10T13:35:00+01:00",
        "version": null,
@@ -232,132 +399,87 @@
      ]
     },
     {
-     "titre": "Le Noël d'Ernest et Célestine",
-     "affiche": "https://image.tmdb.org/t/p/w780/7MkyPjYtscKP5oxPVZT6XjZJU99.jpg",
+     "titre": "Jupiter",
+     "affiche": "https://image.tmdb.org/t/p/w780/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
      "seances": [
       {
-       "debut": "2026-12-09T13:40:00+01:00",
+       "debut": "2026-12-10T14:20:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-12-10T18:45:00+01:00",
        "version": null,
        "salle": 4
       },
       {
-       "debut": "2026-12-09T15:10:00+01:00",
+       "debut": "2026-12-11T14:20:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-12-11T18:45:00+01:00",
        "version": null,
        "salle": 4
       },
       {
-       "debut": "2026-12-12T13:30:00+01:00",
+       "debut": "2026-12-12T21:05:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-12-14T14:20:00+01:00",
+       "version": null,
+       "salle": 1
+      },
+      {
+       "debut": "2026-12-14T18:45:00+01:00",
        "version": null,
        "salle": 4
       },
       {
-       "debut": "2026-12-12T15:10:00+01:00",
+       "debut": "2026-12-15T14:20:00+01:00",
        "version": null,
-       "salle": 4
+       "salle": 1
       },
       {
-       "debut": "2026-12-13T13:30:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-13T15:10:00+01:00",
+       "debut": "2026-12-15T18:45:00+01:00",
        "version": null,
        "salle": 4
       }
      ]
     },
     {
-     "titre": "Astérix : Le Royaume de Nubie",
-     "affiche": "https://image.tmdb.org/t/p/w780/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
+     "titre": "Il faut brûler maman",
+     "affiche": "https://image.tmdb.org/t/p/w780/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
      "seances": [
       {
-       "debut": "2026-12-09T13:40:00+01:00",
+       "debut": "2026-12-10T15:25:00+01:00",
        "version": null,
        "salle": 2
       },
       {
-       "debut": "2026-12-09T16:00:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-09T21:05:00+01:00",
+       "debut": "2026-12-11T15:25:00+01:00",
        "version": null,
        "salle": 2
       },
       {
-       "debut": "2026-12-10T13:30:00+01:00",
+       "debut": "2026-12-12T16:50:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-13T16:50:00+01:00",
+       "version": null,
+       "salle": 4
+      },
+      {
+       "debut": "2026-12-14T15:25:00+01:00",
        "version": null,
        "salle": 2
       },
       {
-       "debut": "2026-12-10T16:15:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-10T21:15:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-11T16:15:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-11T21:15:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-12T13:40:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-12T16:00:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-12T21:05:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-13T13:40:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-13T16:00:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-13T21:05:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-14T16:15:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-14T21:15:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-15T16:15:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-15T21:15:00+01:00",
+       "debut": "2026-12-15T15:25:00+01:00",
        "version": null,
        "salle": 2
       }
@@ -367,21 +489,6 @@
      "titre": "Billie, à la croisée des mondes",
      "affiche": "https://image.tmdb.org/t/p/w780/oifSgkd0jb7ycHUld3IKRVCvmyZ.jpg",
      "seances": [
-      {
-       "debut": "2026-12-09T14:05:00+01:00",
-       "version": null,
-       "salle": 1
-      },
-      {
-       "debut": "2026-12-09T16:20:00+01:00",
-       "version": null,
-       "salle": 1
-      },
-      {
-       "debut": "2026-12-09T18:45:00+01:00",
-       "version": null,
-       "salle": 1
-      },
       {
        "debut": "2026-12-10T16:20:00+01:00",
        "version": null,
@@ -470,268 +577,9 @@
      ]
     },
     {
-     "titre": "Hunger Games : Lever de soleil sur la moisson",
-     "affiche": "https://image.tmdb.org/t/p/w780/2crlvf4VsSQORysk1A8o2jBUduI.jpg",
-     "seances": [
-      {
-       "debut": "2026-12-09T15:40:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-09T20:25:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-10T13:30:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-10T20:35:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-11T13:30:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-11T20:35:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-12T15:40:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-12T20:25:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-13T15:40:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-13T20:25:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-14T13:30:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-14T20:35:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-15T13:30:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-15T20:35:00+01:00",
-       "version": null,
-       "salle": 3
-      }
-     ]
-    },
-    {
-     "titre": "Changer l'Eau des Fleurs",
-     "affiche": "https://image.tmdb.org/t/p/w780/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
-     "seances": [
-      {
-       "debut": "2026-12-09T15:40:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-09T20:45:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-10T13:25:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-10T15:40:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-10T20:45:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-11T13:25:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-11T15:40:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-11T20:45:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-12T15:40:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-12T20:45:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-13T15:40:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-13T20:45:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-14T13:25:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-14T15:40:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-14T20:45:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-15T13:25:00+01:00",
-       "version": null,
-       "salle": 3
-      },
-      {
-       "debut": "2026-12-15T15:40:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-15T20:45:00+01:00",
-       "version": null,
-       "salle": 4
-      }
-     ]
-    },
-    {
-     "titre": "Il faut brûler maman",
-     "affiche": "https://image.tmdb.org/t/p/w780/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
-     "seances": [
-      {
-       "debut": "2026-12-09T16:50:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-10T15:25:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-11T15:25:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-12T16:50:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-13T16:50:00+01:00",
-       "version": null,
-       "salle": 4
-      },
-      {
-       "debut": "2026-12-14T15:25:00+01:00",
-       "version": null,
-       "salle": 2
-      },
-      {
-       "debut": "2026-12-15T15:25:00+01:00",
-       "version": null,
-       "salle": 2
-      }
-     ]
-    },
-    {
-     "titre": "Mon beau-père, ma belle-fille et moi",
-     "affiche": "https://image.tmdb.org/t/p/w780/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
-     "seances": [
-      {
-       "debut": "2026-12-09T18:25:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-10T18:25:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-11T18:25:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-12T18:25:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-13T18:25:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-14T18:25:00+01:00",
-       "version": null,
-       "salle": 5
-      },
-      {
-       "debut": "2026-12-15T18:25:00+01:00",
-       "version": null,
-       "salle": 5
-      }
-     ]
-    },
-    {
      "titre": "Camembert",
      "affiche": "https://image.tmdb.org/t/p/w780/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
      "seances": [
-      {
-       "debut": "2026-12-09T18:45:00+01:00",
-       "version": null,
-       "salle": 4
-      },
       {
        "debut": "2026-12-10T16:45:00+01:00",
        "version": null,
@@ -780,14 +628,91 @@
      ]
     },
     {
-     "titre": "Paper Tiger",
-     "affiche": "https://image.tmdb.org/t/p/w780/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+     "titre": "Le Chat Chapeauté",
+     "affiche": "https://image.tmdb.org/t/p/w780/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
      "seances": [
       {
-       "debut": "2026-12-09T20:45:00+01:00",
+       "debut": "2026-12-10T18:10:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-11T18:10:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-12T13:30:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-12T18:00:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-13T13:30:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-13T18:00:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-14T18:10:00+01:00",
+       "version": null,
+       "salle": 3
+      },
+      {
+       "debut": "2026-12-15T18:10:00+01:00",
+       "version": null,
+       "salle": 3
+      }
+     ]
+    },
+    {
+     "titre": "Mon beau-père, ma belle-fille et moi",
+     "affiche": "https://image.tmdb.org/t/p/w780/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
+     "seances": [
+      {
+       "debut": "2026-12-10T18:25:00+01:00",
        "version": null,
        "salle": 5
       },
+      {
+       "debut": "2026-12-11T18:25:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-12T18:25:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-13T18:25:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-14T18:25:00+01:00",
+       "version": null,
+       "salle": 5
+      },
+      {
+       "debut": "2026-12-15T18:25:00+01:00",
+       "version": null,
+       "salle": 5
+      }
+     ]
+    },
+    {
+     "titre": "Paper Tiger",
+     "affiche": "https://image.tmdb.org/t/p/w780/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+     "seances": [
       {
        "debut": "2026-12-10T20:45:00+01:00",
        "version": null,
@@ -816,56 +741,26 @@
      ]
     },
     {
-     "titre": "Jupiter",
-     "affiche": "https://image.tmdb.org/t/p/w780/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
+     "titre": "Le Noël d'Ernest et Célestine",
+     "affiche": "https://image.tmdb.org/t/p/w780/7MkyPjYtscKP5oxPVZT6XjZJU99.jpg",
      "seances": [
       {
-       "debut": "2026-12-09T21:05:00+01:00",
-       "version": null,
-       "salle": 1
-      },
-      {
-       "debut": "2026-12-10T14:20:00+01:00",
-       "version": null,
-       "salle": 1
-      },
-      {
-       "debut": "2026-12-10T18:45:00+01:00",
+       "debut": "2026-12-12T13:30:00+01:00",
        "version": null,
        "salle": 4
       },
       {
-       "debut": "2026-12-11T14:20:00+01:00",
-       "version": null,
-       "salle": 1
-      },
-      {
-       "debut": "2026-12-11T18:45:00+01:00",
+       "debut": "2026-12-12T15:10:00+01:00",
        "version": null,
        "salle": 4
       },
       {
-       "debut": "2026-12-12T21:05:00+01:00",
-       "version": null,
-       "salle": 1
-      },
-      {
-       "debut": "2026-12-14T14:20:00+01:00",
-       "version": null,
-       "salle": 1
-      },
-      {
-       "debut": "2026-12-14T18:45:00+01:00",
+       "debut": "2026-12-13T13:30:00+01:00",
        "version": null,
        "salle": 4
       },
       {
-       "debut": "2026-12-15T14:20:00+01:00",
-       "version": null,
-       "salle": 1
-      },
-      {
-       "debut": "2026-12-15T18:45:00+01:00",
+       "debut": "2026-12-13T15:10:00+01:00",
        "version": null,
        "salle": 4
       }
@@ -885,5 +780,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-09T22:55:51.130Z"
+ "genereLe": "2026-12-09T23:10:51.214Z"
 }
