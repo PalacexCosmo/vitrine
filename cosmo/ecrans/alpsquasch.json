@@ -5,18 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd14caedde0e6bd7cd789f8e948053b.mp4",
-   "duree": 0,
-   "titre": "ASTERIX : LE ROYAUME DE NUBIE"
-  },
-  {
-   "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
-   "duree": 0,
-   "titre": "BILLIE, A LA CROISEE DES MONDES"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbda7aaeddf5b6af5bdcecc0d948053b.mp4",
    "duree": 0,
    "titre": "CAMEMBERT"
@@ -41,6 +29,12 @@
   },
   {
    "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
+   "duree": 0,
+   "titre": "BILLIE, A LA CROISEE DES MONDES"
+  },
+  {
+   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd664aedde9c3a57adcf2c7bf66053b.mp4",
    "duree": 0,
    "titre": "JUPITER"
@@ -62,6 +56,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe612aeddf0d6f646ff8eedf56a053b.mp4",
    "duree": 0,
    "titre": "PAPER TIGER"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd14caedde0e6bd7cd789f8e948053b.mp4",
+   "duree": 0,
+   "titre": "ASTERIX : LE ROYAUME DE NUBIE"
   },
   {
    "type": "video",
@@ -675,5 +675,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-11T17:41:05.207Z"
+ "genereLe": "2026-12-11T18:26:05.443Z"
 }
