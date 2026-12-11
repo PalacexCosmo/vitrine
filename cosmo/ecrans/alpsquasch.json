@@ -5,18 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf26baeddddf69656ffd8dece4c053b.mp4",
-   "duree": 0,
-   "titre": "CHANGER L'EAU DES FLEURS"
-  },
-  {
-   "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe612aeddf0d6f646ff8eedf56a053b.mp4",
-   "duree": 0,
-   "titre": "PAPER TIGER"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
    "duree": 0,
    "titre": "BILLIE, A LA CROISEE DES MONDES"
@@ -47,6 +35,12 @@
   },
   {
    "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf26baeddddf69656ffd8dece4c053b.mp4",
+   "duree": 0,
+   "titre": "CHANGER L'EAU DES FLEURS"
+  },
+  {
+   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdba746aedde8e2a70289ecb8db50053b.mp4",
    "duree": 0,
    "titre": "IL FAUT BRULER MAMAN"
@@ -74,6 +68,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd664aedde9c3a57adcf2c7bf66053b.mp4",
    "duree": 0,
    "titre": "JUPITER"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe612aeddf0d6f646ff8eedf56a053b.mp4",
+   "duree": 0,
+   "titre": "PAPER TIGER"
   },
   {
    "type": "semaine",
@@ -675,5 +675,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-11T22:41:06.849Z"
+ "genereLe": "2026-12-11T22:56:06.938Z"
 }
