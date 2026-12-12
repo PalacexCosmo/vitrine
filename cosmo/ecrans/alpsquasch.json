@@ -5,18 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbda7aaeddf5b6af5bdcecc0d948053b.mp4",
-   "duree": 0,
-   "titre": "CAMEMBERT"
-  },
-  {
-   "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
-   "duree": 0,
-   "titre": "BILLIE, A LA CROISEE DES MONDES"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbff79aeddffe8b36cc3ccc0ea62053b.mp4",
    "duree": 0,
    "titre": "CLAUDE"
@@ -59,6 +47,12 @@
   },
   {
    "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
+   "duree": 0,
+   "titre": "BILLIE, A LA CROISEE DES MONDES"
+  },
+  {
+   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdba746aedde8e2a70289ecb8db50053b.mp4",
    "duree": 0,
    "titre": "IL FAUT BRULER MAMAN"
@@ -68,6 +62,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbff75aeddfdf38b47fe8dc0e731053b.mp4",
    "duree": 0,
    "titre": "MON BEAU-PERE, MA BELLE-FILLE ET MOI"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbda7aaeddf5b6af5bdcecc0d948053b.mp4",
+   "duree": 0,
+   "titre": "CAMEMBERT"
   },
   {
    "type": "video",
@@ -581,5 +581,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-12T20:26:13.971Z"
+ "genereLe": "2026-12-12T20:56:14.127Z"
 }
