@@ -80,6 +80,17 @@
    "duree": 35,
    "films": [
     {
+     "titre": "L'Île au trésor",
+     "affiche": "https://image.tmdb.org/t/p/w780/cTFDPkgc03LHroByOU8eXL2MKSD.jpg",
+     "seances": [
+      {
+       "debut": "2026-12-12T10:15:00+01:00",
+       "version": null,
+       "salle": 1
+      }
+     ]
+    },
+    {
      "titre": "Le Chat Chapeauté",
      "affiche": "https://image.tmdb.org/t/p/w780/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
      "seances": [
@@ -570,5 +581,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-11T23:26:07.102Z"
+ "genereLe": "2026-12-12T09:11:10.328Z"
 }
