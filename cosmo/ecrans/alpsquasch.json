@@ -2,13 +2,6 @@
  "ecran": "alpsquasch",
  "libelle": "alpsquasch",
  "cinema": "cosmo",
- "elements": [
-  {
-   "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd14caedde0e6bd7cd789f8e948053b.mp4",
-   "duree": 0,
-   "titre": "ASTERIX : LE ROYAUME DE NUBIE"
-  }
- ],
- "genereLe": "2026-12-15T23:11:38.742Z"
+ "elements": [],
+ "genereLe": "2026-12-15T23:26:38.821Z"
 }
