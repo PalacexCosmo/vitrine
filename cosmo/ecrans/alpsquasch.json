@@ -5,15 +5,15 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf26baeddddf69656ffd8dece4c053b.mp4",
    "duree": 0,
-   "titre": "BILLIE, A LA CROISEE DES MONDES"
+   "titre": "CHANGER L'EAU DES FLEURS"
   },
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbc617aedddaf49e04d7ceeefe72053b.mp4",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbb364aeddcde69b79f3d3feb76a053b.mp4",
    "duree": 0,
-   "titre": "AVENGERS : DOOMSDAY"
+   "titre": "DUNE : TROISIEME PARTIE"
   },
   {
    "type": "video",
@@ -29,15 +29,9 @@
   },
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf26baeddddf69656ffd8dece4c053b.mp4",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
    "duree": 0,
-   "titre": "CHANGER L'EAU DES FLEURS"
-  },
-  {
-   "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbb364aeddcde69b79f3d3feb76a053b.mp4",
-   "duree": 0,
-   "titre": "DUNE : TROISIEME PARTIE"
+   "titre": "BILLIE, A LA CROISEE DES MONDES"
   },
   {
    "type": "video",
@@ -50,6 +44,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbff79aeddffe8b36cc3ccc0ea62053b.mp4",
    "duree": 0,
    "titre": "CLAUDE"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbc617aedddaf49e04d7ceeefe72053b.mp4",
+   "duree": 0,
+   "titre": "AVENGERS : DOOMSDAY"
   },
   {
    "type": "video",
@@ -218,5 +218,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-21T23:12:26.346Z"
+ "genereLe": "2026-12-22T15:27:31.657Z"
 }
