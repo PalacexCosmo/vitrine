@@ -5,12 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbc617aedddaf49e04d7ceeefe72053b.mp4",
-   "duree": 0,
-   "titre": "AVENGERS : DOOMSDAY"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf26baeddddf69656ffd8dece4c053b.mp4",
    "duree": 0,
    "titre": "CHANGER L'EAU DES FLEURS"
@@ -38,6 +32,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd656aedde7c3a7678bdecfd06e053b.mp4",
    "duree": 0,
    "titre": "LE NOEL D'ERNEST ET CELESTINE"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbc617aedddaf49e04d7ceeefe72053b.mp4",
+   "duree": 0,
+   "titre": "AVENGERS : DOOMSDAY"
   },
   {
    "type": "video",
@@ -783,5 +783,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-23T22:27:41.813Z"
+ "genereLe": "2026-12-23T22:57:41.975Z"
 }
