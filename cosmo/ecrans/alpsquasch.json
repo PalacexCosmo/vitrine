@@ -5,12 +5,6 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf970aeddc1bc8d7d8fdfcdbe39053b.mp4",
-   "duree": 0,
-   "titre": "I PLAY ROCKY"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbb364aeddcde69b79f3d3feb76a053b.mp4",
    "duree": 0,
    "titre": "DUNE : TROISIEME PARTIE"
@@ -26,6 +20,12 @@
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf26baeddddf69656ffd8dece4c053b.mp4",
    "duree": 0,
    "titre": "CHANGER L'EAU DES FLEURS"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf970aeddc1bc8d7d8fdfcdbe39053b.mp4",
+   "duree": 0,
+   "titre": "I PLAY ROCKY"
   },
   {
    "type": "video",
@@ -783,5 +783,5 @@
    ]
   }
  ],
- "genereLe": "2026-12-23T20:12:41.102Z"
+ "genereLe": "2026-12-23T20:27:41.179Z"
 }
