@@ -5,33 +5,9 @@
  "elements": [
   {
    "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
-   "duree": 0,
-   "titre": "BILLIE, A LA CROISEE DES MONDES"
-  },
-  {
-   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd14caedde0e6bd7cd789f8e948053b.mp4",
    "duree": 0,
    "titre": "ASTERIX : LE ROYAUME DE NUBIE"
-  },
-  {
-   "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbc617aedddaf49e04d7ceeefe72053b.mp4",
-   "duree": 0,
-   "titre": "AVENGERS : DOOMSDAY"
-  },
-  {
-   "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbcd6aaedddae2a077cfd4f3cd66053b.mp4",
-   "duree": 0,
-   "titre": "JUMANJI : BIENVENUE DANS NOTRE MONDE"
-  },
-  {
-   "type": "video",
-   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbb364aeddcde69b79f3d3feb76a053b.mp4",
-   "duree": 0,
-   "titre": "DUNE : TROISIEME PARTIE"
   },
   {
    "type": "video",
@@ -47,9 +23,21 @@
   },
   {
    "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbe671aedd9df29c5cc38ec6fa31053b.mp4",
+   "duree": 0,
+   "titre": "BILLIE, A LA CROISEE DES MONDES"
+  },
+  {
+   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbd656aedde7c3a7678bdecfd06e053b.mp4",
    "duree": 0,
    "titre": "LE NOEL D'ERNEST ET CELESTINE"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbb364aeddcde69b79f3d3feb76a053b.mp4",
+   "duree": 0,
+   "titre": "DUNE : TROISIEME PARTIE"
   },
   {
    "type": "video",
@@ -59,9 +47,21 @@
   },
   {
    "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbcd6aaedddae2a077cfd4f3cd66053b.mp4",
+   "duree": 0,
+   "titre": "JUMANJI : BIENVENUE DANS NOTRE MONDE"
+  },
+  {
+   "type": "video",
    "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbf26baeddddf69656ffd8dece4c053b.mp4",
    "duree": 0,
    "titre": "CHANGER L'EAU DES FLEURS"
+  },
+  {
+   "type": "video",
+   "media": "https://trailers.imscine.com/ld/bbbc1d2ef825d640d3c9fb8e5ccdf25eb127e4dda140c5af2e4cc0b85f160986874bdbc617aedddaf49e04d7ceeefe72053b.mp4",
+   "duree": 0,
+   "titre": "AVENGERS : DOOMSDAY"
   },
   {
    "type": "semaine",
@@ -510,5 +510,5 @@
    ]
   }
  ],
- "genereLe": "2027-01-01T23:28:52.578Z"
+ "genereLe": "2027-01-02T15:43:57.910Z"
 }
